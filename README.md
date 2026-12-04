@@ -18,3 +18,5 @@
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/hassaan-raheel-9a9bb8311/)
 [![Gmail](https://img.shields.io/badge/-Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:hassaanraheel221@gmail.com)
+
+![Profile views](https://komarev.com/ghpvc/?username=hassaan200416&style=flat-square&color=blue)
