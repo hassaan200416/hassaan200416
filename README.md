@@ -18,10 +18,6 @@ AI and Full-Stack Developer · Computer Science student at Bahria University
 ![Supabase](https://img.shields.io/badge/-Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black)
 ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
-## Currently learning
-
-NLP model evaluation, air-quality forecasting, and access controls for apps with multiple user roles.
-
 ## Connect
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/hassaan-raheel-9a9bb8311/)
